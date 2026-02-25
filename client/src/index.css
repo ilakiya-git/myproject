@@ -1,0 +1,55 @@
+:root {
+  /* Light Theme (Default, later overridden by data-theme) */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f1f5f9;
+  --bg-quaternary: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border-color: #cbd5e1;
+  --accent-primary: #3b82f6;
+  --accent-hover: #2563eb;
+  --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);
+  --button-gradient: linear-gradient(135deg, #3b82f6, #0f172a);
+  --button-gradient-hover: linear-gradient(135deg, #2563eb, #1e293b);
+  --heading-gradient: linear-gradient(135deg, #3b82f6, #475569, #000000);
+}
+
+[data-theme='dark'] {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #334155;
+  --bg-quaternary: #475569;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --border-color: #475569;
+  --accent-primary: #3b82f6;
+  --accent-hover: #2563eb;
+  --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+  --button-gradient: linear-gradient(135deg, #3b82f6, #000000);
+  --button-gradient-hover: linear-gradient(135deg, #2563eb, #1f2937);
+  --heading-gradient: linear-gradient(135deg, #3b82f6, #64748b, #000000);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--bg-gradient);
+  color: var(--text-primary);
+  min-height: 100vh;
+  font-weight: 400;
+  line-height: 1.6;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.3);
+  color: var(--accent-primary);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
